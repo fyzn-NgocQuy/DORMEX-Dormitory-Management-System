@@ -1,0 +1,6 @@
+{
+  "name": "DORMEX - Quản Lý Kí Túc Xá UTC2",
+  "description": "Cổng thông tin và hệ thống quản lý kí túc xá thông minh cho Sinh viên, Nhân viên quản lý và Admin tại Phân hiệu Trường Đại học Giao thông Vận tải TP.HCM (UTC2).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
